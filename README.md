@@ -46,7 +46,7 @@ pipwin install pyaudio
 
 
 python main.py
-
+'''
 
 
 How to Use (Example Commands)
